@@ -2,7 +2,7 @@
   <img src="assets/images/website_main_text.png" alt="DART Logo" width = "30%">
 </p>
 
-# website
+# neptune
 The Disclosure Avoidance Redaction Tool (website) is designed to ensure the anonymization of sensitive information within a DataFrame. Tailored for environments where data privacy and confidentiality are of utmost importance, encompasses a variety of methods to redact sensitive data. These methods are meticulously designed to cater to specific criteria, including frequency of data, predefined minimum thresholds, and records earmarked for redaction as per user requests. 
 
 ## Requirements
