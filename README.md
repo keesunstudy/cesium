@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/images/DAR-T_main_text.png" alt="DART Logo" width = "30%">
+  <img src="assets/images/website_main_text.png" alt="DART Logo" width = "30%">
 </p>
 
-## Overview
-The Disclosure Avoidance Redaction Tool (DAR-T) is designed to ensure the anonymization of sensitive information within a DataFrame. Tailored for environments where data privacy and confidentiality are of utmost importance, encompasses a variety of methods to redact sensitive data. These methods are meticulously designed to cater to specific criteria, including frequency of data, predefined minimum thresholds, and records earmarked for redaction as per user requests. 
+# website
+The Disclosure Avoidance Redaction Tool (website) is designed to ensure the anonymization of sensitive information within a DataFrame. Tailored for environments where data privacy and confidentiality are of utmost importance, encompasses a variety of methods to redact sensitive data. These methods are meticulously designed to cater to specific criteria, including frequency of data, predefined minimum thresholds, and records earmarked for redaction as per user requests. 
 
 ## Requirements
 Python Version:
@@ -22,7 +22,7 @@ pip install pandas
 (Note: itertools is part of the Python standard library and does not need to be installed separately.)
 
 # Where to get it
-The source code is currently hosted on GitHub at: https://github.com/P20WCommunityOfInnovation/DAR-T
+The source code is currently hosted on GitHub at: https://github.com/P20WCommunityOfInnovation/website
 
 Binary installers for the latest released version are available at the Python Package Index (PyPI).
 
